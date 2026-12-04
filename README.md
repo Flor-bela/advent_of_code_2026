@@ -4,3 +4,4 @@ https://adventofcode.com/2026
 ongoing 🎄
 
 Day 1: Part 1 ✅ | Part 2 ✅
+Day 1: Part 1 ✅ | Part 2 ✅ (need to check this one again...)
